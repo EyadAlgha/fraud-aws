@@ -1,0 +1,8 @@
+cdk.out/
+__pycache__/
+cdk.out/
+.venv/
+*.pyc
+.env
+.vscode/
+serving/code/*
